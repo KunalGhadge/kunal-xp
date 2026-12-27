@@ -1,0 +1,90 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1750 >>
+stream
+BT
+/F1 16 Tf
+50 770 Td
+(Kunal Ghadge) Tj
+/F1 10 Tf
+0 -18 Td
+(BE Computer Engineering - Artificial Intelligence & Machine Learning) Tj
+0 -15 Td
+(MGM College of Engineering & Technology, Kamothe, Navi Mumbai, India) Tj
+0 -15 Td
+(GitHub: https://github.com/KunalGhadge) Tj
+0 -15 Td
+(LinkedIn: https://www.linkedin.com/in/kunal-ghadge-11a6b6366/) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(PROFILE) Tj
+0 -15 Td
+(Engineering student exploring AI/ML, multi-agent systems, embedded hardware) Tj
+0 -15 Td
+(tooling, and full-stack web development while building AI-powered products.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(EDUCATION) Tj
+0 -15 Td
+(BE Computer Engineering \(AI & ML\) - Pursuing) Tj
+0 -15 Td
+(MGM College of Engineering & Technology, Kamothe, Navi Mumbai) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(PROJECTS) Tj
+0 -15 Td
+(- Zentri AI Product Manager \(2026\): AI product manager built with Next.js,) Tj
+0 -15 Td
+(  TypeScript, Vercel AI SDK, Drizzle ORM, and PostgreSQL.) Tj
+0 -15 Td
+(- SagarDrishti AI - Team WE# \(SIH 2026\): Team multi-agent marine intelligence) Tj
+0 -15 Td
+(  platform built with Next.js, TypeScript, Leaflet, and AI SDKs.) Tj
+0 -15 Td
+(- ArduinoX \(2026\): Open-source terminal AI coding agent for Arduino hardware.) Tj
+0 -15 Td
+(- VelxioAI \(2026\): AI-native embedded studio & emulator \(extended from open-source\).) Tj
+0 -15 Td
+(- AgentMail \(2026\): Async messaging protocol for AI agents via MCP & Supabase.) Tj
+0 -15 Td
+(- SnapMeet, SmartCampus, StreetScout, CrocKicks, PhonkCTRL Studio, PropertyLink.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(SKILLS \(EXPLORING / BUILDING WITH / WORKING KNOWLEDGE\)) Tj
+0 -15 Td
+(Languages: Python, JavaScript, TypeScript, HTML, CSS) Tj
+0 -15 Td
+(Frameworks & Tools: React, Next.js, Node.js, Tailwind CSS, Git, GitHub) Tj
+0 -15 Td
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002042 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2112
+%%EOF

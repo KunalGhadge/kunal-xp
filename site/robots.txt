@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Allow: /room
+Disallow: /admin
+Disallow: /api/admin/
+
+Sitemap: /sitemap.xml

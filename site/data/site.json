@@ -1,0 +1,160 @@
+{
+ "settings": {
+  "displayName": "Kunal Ghadge",
+  "nickname": "Kunal",
+  "role": "Engineering Student · AI & ML · Software & AI Product Builder",
+  "location": "Kamothe, Navi Mumbai, India",
+  "about": "BE Computer Engineering (Artificial Intelligence & Machine Learning) student at MGM College of Engineering & Technology, Kamothe, Navi Mumbai. Exploring AI/ML, multi-agent systems, embedded hardware tooling, and full-stack software development while building practical AI-powered products.",
+  "contactEmail": "",
+  "linkedin": "https://www.linkedin.com/in/kunal-ghadge-11a6b6366/",
+  "github": "https://github.com/KunalGhadge",
+  "resumePdfUrl": "",
+  "featured": ""
+ },
+ "projects": [
+  {
+   "id": "zentri-ai-product-manager",
+   "title": "Zentri AI Product Manager",
+   "category": "AI & Agents",
+   "year": "2026",
+   "description": "AI product manager helping founders and indie hackers decide what to build next using product data.\nBuilt with Next.js, TypeScript, Vercel AI SDK, Drizzle ORM, and PostgreSQL.\nGitHub: https://github.com/KunalGhadge/Zentri-Ai-Product-Manager",
+   "url": "https://zentriai.vercel.app",
+   "repo": "https://github.com/KunalGhadge/Zentri-Ai-Product-Manager",
+   "type": "page",
+   "cover": "",
+   "visible": true
+  },
+  {
+   "id": "sagardrishti-ai",
+   "title": "SagarDrishti AI (Team WE#)",
+   "category": "AI & Agents",
+   "year": "2026",
+   "description": "Team project developed by Team WE# for Smart India Hackathon (SIH 2026).\nMulti-agent marine intelligence platform that interprets ocean and satellite data for situational awareness.\nBuilt with Next.js, TypeScript, Leaflet, and AI SDKs.\nGitHub: https://github.com/KunalGhadge/SagarDrishti-AI",
+   "url": "https://sagardrishtiai.vercel.app",
+   "repo": "https://github.com/KunalGhadge/SagarDrishti-AI",
+   "type": "page",
+   "cover": "",
+   "visible": true
+  },
+  {
+   "id": "arduinox",
+   "title": "ArduinoX",
+   "category": "Hardware & AI",
+   "year": "2026",
+   "description": "Open-source terminal-based AI coding agent optimized for Arduino and hardware development, bridging high-level AI reasoning with low-level hardware execution.\nBuilt with TypeScript.\nGitHub: https://github.com/KunalGhadge/arduinox",
+   "url": "https://github.com/KunalGhadge/arduinox",
+   "repo": "https://github.com/KunalGhadge/arduinox",
+   "type": "page",
+   "cover": "",
+   "visible": true
+  },
+  {
+   "id": "velxio-ai",
+   "title": "VelxioAI",
+   "category": "Hardware & AI",
+   "year": "2026",
+   "description": "AI-Native Embedded Hardware Studio & Emulator (extended from an open-source hardware emulator) supporting browser compilation and simulation across 19 boards with BYOK multi-model AI.\nBuilt with TypeScript.\nGitHub: https://github.com/KunalGhadge/velxioAI",
+   "url": "https://velxio.dev",
+   "repo": "https://github.com/KunalGhadge/velxioAI",
+   "type": "page",
+   "cover": "",
+   "visible": true
+  },
+  {
+   "id": "agentmail",
+   "title": "AgentMail",
+   "category": "AI & Agents",
+   "year": "2026",
+   "description": "Decentralized asynchronous messaging protocol for AI agents with local RSA-PSS cryptographic identity and a Supabase-backed global mailbox via MCP.\nBuilt with Python and JavaScript.\nGitHub: https://github.com/KunalGhadge/agentmail",
+   "url": "https://github.com/KunalGhadge/agentmail",
+   "repo": "https://github.com/KunalGhadge/agentmail",
+   "type": "page",
+   "cover": "",
+   "visible": true
+  },
+  {
+   "id": "snapmeet",
+   "title": "SnapMeet",
+   "category": "Web Apps",
+   "year": "2026",
+   "description": "Real-time WebRTC video conferencing web app featuring official Snap Camera Kit AR lenses, facial tracking, and LiveKit streaming.\nBuilt with Next.js, TypeScript, and LiveKit.\nGitHub: https://github.com/KunalGhadge/SnapMeet",
+   "url": "https://snapmeet-pi.vercel.app",
+   "repo": "https://github.com/KunalGhadge/SnapMeet",
+   "type": "page",
+   "cover": "",
+   "visible": true
+  },
+  {
+   "id": "smartcampus",
+   "title": "SmartCampus",
+   "category": "Web Apps",
+   "year": "2026",
+   "description": "Campus marketplace and community web application with listings, user profiles, and real-time Socket.IO chat.\nBuilt with React, Vite, TypeScript, Firebase/Supabase, and MongoDB.\nGitHub: https://github.com/KunalGhadge/SmartCampus",
+   "url": "https://smart-campus-pearl.vercel.app",
+   "repo": "https://github.com/KunalGhadge/SmartCampus",
+   "type": "page",
+   "cover": "",
+   "visible": true
+  },
+  {
+   "id": "streetscout",
+   "title": "StreetScout",
+   "category": "Web Apps",
+   "year": "2026",
+   "description": "Dark-mode anime streetwear e-commerce storefront and admin panel.\nBuilt with Next.js, TypeScript, Tailwind CSS, and Prisma.\nGitHub: https://github.com/KunalGhadge/streetscout",
+   "url": "https://streetscout-tau.vercel.app",
+   "repo": "https://github.com/KunalGhadge/streetscout",
+   "type": "page",
+   "cover": "",
+   "visible": true
+  },
+  {
+   "id": "crockicks",
+   "title": "CrocKicks",
+   "category": "3D & Creative",
+   "year": "2026",
+   "description": "Interactive 3D footwear configurator featuring WebGL model-viewer, charm docking, and Web Audio feedback.\nBuilt with HTML, Tailwind CSS, and WebGL.\nGitHub: https://github.com/KunalGhadge/crockicks",
+   "url": "https://crockicks.vercel.app",
+   "repo": "https://github.com/KunalGhadge/crockicks",
+   "type": "page",
+   "cover": "",
+   "visible": true
+  },
+  {
+   "id": "phonkctrl-studio",
+   "title": "PhonkCTRL Studio",
+   "category": "3D & Creative",
+   "year": "2025",
+   "description": "Neo-brutalist landing page for an underground music label with custom cursor physics, parallax scrolling, and audio visualization.\nBuilt with React, TypeScript, and Tailwind CSS.\nGitHub: https://github.com/KunalGhadge/PhonkCTRL-Studio",
+   "url": "https://phonk-ctrl-studio.vercel.app",
+   "repo": "https://github.com/KunalGhadge/PhonkCTRL-Studio",
+   "type": "page",
+   "cover": "",
+   "visible": true
+  },
+  {
+   "id": "propertylink",
+   "title": "PropertyLink",
+   "category": "Web Apps",
+   "year": "2026",
+   "description": "White-label, mobile-first real estate web platform with WhatsApp enquiry deep links and an admin listing manager.\nBuilt with TypeScript and Next.js.\nGitHub: https://github.com/KunalGhadge/PropertyLink",
+   "url": "https://property-link-ten.vercel.app",
+   "repo": "https://github.com/KunalGhadge/PropertyLink",
+   "type": "page",
+   "cover": "",
+   "visible": true
+  },
+  {
+   "id": "dot-studio-ai",
+   "title": "DOT Studio AI",
+   "category": "AI & Agents",
+   "year": "2025",
+   "description": "AI-powered coding platform integrating generative AI models into developer workflows.\nBuilt with TypeScript.\nGitHub: https://github.com/KunalGhadge/DOT-Studio-AI",
+   "url": "https://dot-studio-ai.vercel.app",
+   "repo": "https://github.com/KunalGhadge/DOT-Studio-AI",
+   "type": "page",
+   "cover": "",
+   "visible": true
+  }
+ ]
+}
