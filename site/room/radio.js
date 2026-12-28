@@ -5,6 +5,9 @@ const AC = window.AudioContext || window.webkitAudioContext;
 // a few milliseconds of silence: played inside the click so Safari lets the same element play real tracks afterwards
 const SILENT = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA=';
 const HISS = 0.03;
+const TRACKS = [
+  { title: 'Kunal FM', artists: 'Track 01', preview: '/room/radio-track.mp3?v=7' },
+];
 
 export function createRadio({ say }) {
   let ctx = null, el = null, n = null, tracks = null, loading = null, order = [], at = 0, on = false, fails = 0, level = 1, token = 0;
@@ -54,16 +57,11 @@ export function createRadio({ say }) {
 
   function load() {
     if (tracks) return Promise.resolve(tracks);
-    loading = loading || fetch('/api/spotify?previews=1').then((r) => (r.ok ? r.json() : null))
-      .then((j) => ((j && j.tracks) || []).filter((t) => t && typeof t.preview === 'string' && /^https:\/\//.test(t.preview)))
-      .catch(() => []);
-    return loading.then((list) => {
-      if (!list.length) { loading = null; return list; }      // nothing this time: ask again on the next click
-      tracks = list;
-      order = tracks.map((_, i) => i);
-      for (let i = order.length - 1; i > 0; i--) { const j = (Math.random() * (i + 1)) | 0; [order[i], order[j]] = [order[j], order[i]]; }
-      return tracks;
-    });
+    const list = TRACKS.filter((t) => t && typeof t.preview === 'string' && /^(\/|https:\/\/)/.test(t.preview));
+    tracks = list;
+    order = tracks.map((_, i) => i);
+    for (let i = order.length - 1; i > 0; i--) { const j = (Math.random() * (i + 1)) | 0; [order[i], order[j]] = [order[j], order[i]]; }
+    return Promise.resolve(tracks);
   }
 
   // the sound of turning the dial: a burst of static that sweeps, then settles into the station
